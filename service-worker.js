@@ -1,4 +1,4 @@
-const CACHE_NAME = "cabo-viagens-reveillon-2027-v1";
+const CACHE_NAME = "cabo-viagens-reveillon-2027-v2";
 
 const FILES_TO_CACHE = [
   "/",
@@ -13,7 +13,8 @@ const FILES_TO_CACHE = [
   "/core/datamanager.js",
   "/js/calculo.js",
   "/manifest.json",
-  "/icons/reveillon-2027-splash.png"
+  "/icons/reveillon-2027-splash.png",
+  "/icons/cabo-viagens-logo-reveillon-2027.jpg"
 ];
 
 self.addEventListener("install", event => {

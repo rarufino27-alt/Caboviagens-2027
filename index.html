@@ -54,6 +54,51 @@
   .seasonal-notice p{margin:0;font-size:13px;line-height:1.55}
   .seasonal-notice .seasonal-percent{color:#ffdc83;font-weight:900}
   @media(max-width:520px){.splash-screen{padding:6px}.splash-newyear-art{height:78vh}.header:after{font-size:13px;letter-spacing:5px}}
+
+  /* Réveillon 2027 — acabamento integrado */
+  .splash-screen{
+    background:
+      radial-gradient(ellipse at 50% 45%,rgba(8,191,174,.18),transparent 58%),
+      linear-gradient(145deg,#031a36 0%,#062c56 48%,#041a35 100%);
+    overflow:hidden;
+  }
+  .splash-screen:before,.splash-screen:after{
+    content:"";position:absolute;inset:-20%;pointer-events:none;opacity:.45;
+    background-image:radial-gradient(circle,rgba(255,211,112,.9) 0 1px,transparent 2px);
+    background-size:47px 53px;animation:festive-drift 18s linear infinite;
+  }
+  .splash-screen:after{opacity:.22;background-size:71px 83px;animation-duration:27s;transform:rotate(18deg)}
+  .splash-newyear-content{position:relative;z-index:1;width:min(100%,620px);gap:12px}
+  .splash-newyear-art{
+    width:min(100%,560px);height:min(78vh,900px);object-fit:contain;
+    border-radius:0;filter:drop-shadow(0 18px 42px rgba(0,0,0,.28));
+    -webkit-mask-image:radial-gradient(ellipse 92% 96% at 50% 50%,#000 72%,transparent 100%);
+    mask-image:radial-gradient(ellipse 92% 96% at 50% 50%,#000 72%,transparent 100%);
+    animation:splash-logo-in 1s cubic-bezier(.2,.8,.2,1) both;
+  }
+  .splash-loader{background:rgba(255,255,255,.2)}
+  .splash-loader span{background:linear-gradient(90deg,#d8a52b,#fff0a6,#08bfae)}
+  .splash-loading-text{color:#ffedc0}
+  @keyframes festive-drift{from{background-position:0 0}to{background-position:180px 210px}}
+  .header{
+    background:linear-gradient(112deg,#041b38 0%,#07366d 48%,#087f91 100%);
+    border-bottom:3px solid #d6aa4c;position:relative;overflow:hidden;
+  }
+  .header:before{content:"✦  ✧  ✦  ✧  ✦";position:absolute;right:12px;top:9px;color:rgba(255,218,133,.7);font-size:18px;letter-spacing:9px;pointer-events:none}
+  .header .brand-logo{width:82px;height:66px;object-fit:contain;border-radius:12px;background:rgba(255,255,255,.08);padding:2px}
+  .header-intro h1,.header-intro p,.brand-name,.brand-sub{color:#fff}
+  .header-intro h1{ text-shadow:0 2px 14px rgba(0,0,0,.2)}
+  .status-pill{border-color:rgba(255,220,140,.5);color:#fff}
+  .section-heading h2{color:#07366d}
+  .card{border:1px solid rgba(184,143,54,.28);border-top:3px solid #c99b3e;box-shadow:0 10px 30px rgba(7,38,77,.08)}
+  .card-label i,.field-label i{color:#b8892f}
+  .cta-btn,.btn-primary{background:linear-gradient(110deg,#07366d,#0878a8 65%,#0b9d91);border:1px solid rgba(255,218,133,.7);box-shadow:0 8px 20px rgba(7,54,109,.22)}
+  .seasonal-notice{background:linear-gradient(120deg,#041b38,#07366d 62%,#087f91);border:1px solid #d6aa4c;box-shadow:0 10px 25px rgba(7,54,109,.17)}
+  .seasonal-notice strong{color:#ffdc83}
+  .seasonal-audio-btn{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:9px 13px;border:1px solid rgba(255,220,140,.65);border-radius:999px;background:rgba(255,255,255,.1);color:#fff;font-weight:700;font-size:12px}
+  .seasonal-audio-btn:focus-visible{outline:3px solid #ffdc83;outline-offset:3px}
+  @media(max-width:520px){.splash-newyear-art{height:75vh}.header .brand-logo{width:66px;height:56px}.header:before{font-size:13px;letter-spacing:4px}}
+  @media(prefers-reduced-motion:reduce){.splash-screen:before,.splash-screen:after{animation:none}}
 </style>
 
 </head>
@@ -63,7 +108,7 @@
 <!-- TELA INICIAL / SPLASH CABO VIAGENS -->
 <div class="splash-screen" id="splashScreen" role="status" aria-live="polite" aria-label="Carregando Cabo Viagens">
   <div class="splash-content splash-newyear-content">
-    <img class="splash-newyear-art" src="icons/reveillon-2027-splash.png" alt="CABO VIAGENS deseja Feliz Ano Novo 2027. Aviso de reajuste de 40% nas tarifas de todas as rotas.">
+    <img class="splash-newyear-art" src="icons/reveillon-2027-splash.png" alt="CABO VIAGENS deseja Feliz Ano Novo 2027.">
     <div class="splash-loader" aria-hidden="true"><span></span></div>
     <p class="splash-loading-text">Preparando sua viagem para 2027...</p>
   </div>
@@ -79,7 +124,7 @@
     <div class="brand-row">
 
       <div class="brand">
-        <img class="brand-logo" src="icons/cabo-viagens-logo.png" alt="Logo Cabo Viagens">
+        <img class="brand-logo" src="icons/cabo-viagens-logo-reveillon-2027.jpg" alt="Logo Cabo Viagens — edição Réveillon 2027">
 
         <div>
           <div class="brand-name">CABO</div>
@@ -118,7 +163,7 @@
 
 <div class="seasonal-notice" role="note" aria-label="Comunicado de reajuste de tarifas">
   <strong>🎆 COMUNICADO ESPECIAL — RÉVEILLON 2027</strong>
-  <p>Devido ao grande volume de solicitações e para ampliar a disponibilidade de motoristas, as tarifas foram reajustadas em <span class="seasonal-percent">40% em todas as rotas, sem exceção</span>. A medida busca proporcionar mais disponibilidade, agilidade e qualidade no atendimento. Agradecemos a compreensão e desejamos um excelente Ano Novo!</p>
+  <p>Devido ao grande volume de solicitações e para ampliar a disponibilidade de motoristas, as tarifas foram reajustadas em <span class="seasonal-percent">40% em todas as rotas, sem exceção</span>. A medida busca proporcionar mais disponibilidade, agilidade e qualidade no atendimento. Agradecemos a compreensão e desejamos um excelente Ano Novo!</p><button class="seasonal-audio-btn" id="seasonalAudioBtn" type="button" aria-label="Ouvir saudação de Ano Novo"><i class="fa-solid fa-volume-high" aria-hidden="true"></i> Ouvir saudação de Ano Novo</button>
 </div>
 
 <div class="app-container">
@@ -254,8 +299,8 @@
 
             <select id="feira">
               <option value="0">Nenhuma</option>
-              <option value="4.99">1 carrinho</option>
-              <option value="7.99">2 carrinhos</option>
+              <option value="2.50">1 carrinho</option>
+              <option value="4.00">2 carrinhos</option>
             </select>
 
           </label>
@@ -269,9 +314,9 @@
 
             <select id="animal">
               <option value="0">Nenhum</option>
-              <option value="4.99">Pequeno</option>
-              <option value="7.99">Médio</option>
-              <option value="11.99">Grande</option>
+              <option value="2.50">Pequeno</option>
+              <option value="4.00">Médio</option>
+              <option value="6.00">Grande</option>
             </select>
 
           </label>
@@ -301,7 +346,7 @@
 
             <select id="saidaPraia">
               <option value="0">Não</option>
-              <option value="9.99">Sim</option>
+              <option value="5.00">Sim</option>
             </select>
 
           </label>
@@ -702,7 +747,7 @@ function calcular(){
 
   if(esperaVal > 5){
 
-    taxas += 3 + ((esperaVal-5)*0.6);
+    taxas += (3 + ((esperaVal-5)*0.6)) * 0.5;
 
   }
 
@@ -714,7 +759,7 @@ function calcular(){
 
     if(min >= 1350 || min < 300){
 
-      taxas += base <= 24.99 ? 5 : base * 0.35;
+      taxas += (base <= 24.99 ? 5 : base * 0.35) * 0.5;
 
     }
 
@@ -785,7 +830,7 @@ document.getElementById("btnContinuar").onclick = ()=>{
 
   if(esperaVal > 5){
 
-    const esperaCalc = 3 + ((esperaVal-5)*0.6);
+    const esperaCalc = (3 + ((esperaVal-5)*0.6)) * 0.5;
 
     taxas += esperaCalc;
 
@@ -801,7 +846,7 @@ document.getElementById("btnContinuar").onclick = ()=>{
 
     if(min >= 1350 || min < 300){
 
-      const adicional = base <= 24.99 ? 5 : base*0.35;
+      const adicional = (base <= 24.99 ? 5 : base*0.35) * 0.5;
 
       taxas += adicional;
 
@@ -860,13 +905,34 @@ document.getElementById("btnContinuar").onclick = ()=>{
 <script>
 (() => {
   const splash = document.getElementById("splashScreen");
+  const greeting = "O Cabo Viagens deseja a você um Feliz Ano Novo 2027! Que seu caminho seja iluminado por novas conquistas, bons encontros e muitas histórias felizes. Boas festas!";
+  const speakGreeting = () => {
+    if (!("speechSynthesis" in window)) return false;
+    try {
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(greeting);
+      utterance.lang = "pt-BR";
+      utterance.rate = 0.96;
+      utterance.pitch = 1.04;
+      utterance.volume = 0.9;
+      const voices = window.speechSynthesis.getVoices();
+      const ptVoice = voices.find(v => /^pt-BR/i.test(v.lang)) || voices.find(v => /^pt/i.test(v.lang));
+      if (ptVoice) utterance.voice = ptVoice;
+      window.speechSynthesis.speak(utterance);
+      return true;
+    } catch (e) { console.warn("Saudação sonora indisponível:", e); return false; }
+  };
+  const audioButton = document.getElementById("seasonalAudioBtn");
+  if (audioButton) audioButton.addEventListener("click", speakGreeting);
+  // Tenta a saudação automaticamente; alguns navegadores exigem interação prévia.
+  window.addEventListener("load", () => { window.setTimeout(speakGreeting, 900); }, { once: true });
   if (!splash) return;
   const dismiss = () => {
     splash.classList.add("is-hidden");
     window.setTimeout(() => splash.remove(), 650);
   };
   // Exibe a abertura por um breve período para apresentar a marca e a saudação.
-  window.setTimeout(dismiss, 7500);
+  window.setTimeout(dismiss, 9000);
 })();
 </script>
 <script>
