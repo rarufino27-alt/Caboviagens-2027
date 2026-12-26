@@ -1,4 +1,4 @@
-const CACHE_NAME = "cabo-viagens-reveillon-2027-v2";
+const CACHE_NAME = "cabo-viagens-reveillon-premium-v3";
 
 const FILES_TO_CACHE = [
   "/",
@@ -13,6 +13,9 @@ const FILES_TO_CACHE = [
   "/core/datamanager.js",
   "/js/calculo.js",
   "/manifest.json",
+  "/audio/reveillon-2027-fireworks.wav",
+  "/icons/reveillon-2027-banner.jpg",
+  "/icons/reveillon-2027-premium-splash.jpg",
   "/icons/reveillon-2027-splash.png",
   "/icons/cabo-viagens-logo-reveillon-2027.jpg"
 ];
