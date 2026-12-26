@@ -1,0 +1,1358 @@
+[
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "T.I Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Praça Theo Silva Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Rua São joão Centro do Cabo",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Hospital Mendo Sampaio (Mista)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Clínica Amor & Saúde",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Hospital Infantil Centro do Cabo",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Hospital InfantoJuvenil Centro do Cabo",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Câmara dos vereadores do Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Mauriti",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Torrinha Baixa",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Torrinha Alta",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Malaquias Baixo (inclui R. 5,9)",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Malaquias Alto Área da IEADPE",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Malaquias Alto (R. 4,7,10...)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Cohab Antes da Passira",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Cohab Após a Passira",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Terminal de Ônibus da Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Posto de Saúde na Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "UPA24h na Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Rua Do Açude Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Rua Cristo Rei Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bairro São Francisco PRAÇA",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bairro São Francisco Baixo",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bairro São Francisco Alto",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bairro São Francisco Alto Rua 52, 28 e tv.",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bairro São Francisco Alto dos Mirandas",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bairro São Francisco Caixa D'água",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bairro São Francisco Rua do Bicudo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bairro São Francisco Rua 53",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bairro São Francisco Rua da Aurora",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bela Vista Alta",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bela Vista Baixa",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Cruzeiro",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Padaria de Gilberto cruzeiro",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Toca",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Rua 25 da Bela Vista",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Charnequinha Baixa",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Charnequinha Alta",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Charnequinha (Área da quadra e aredores)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Charnequinha (R. 2 após área da quadra)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Sapucaia",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Destilaria",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Comunidade da Destilaria",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Clube da Destilaria",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Vila Social",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Rua do Dique (Vila Social)",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Motel Intense Prime",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Condomínio em frente ao Intense",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "SAFPE PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "ATACADÃO PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "ASSAÍ PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Igreja do Amor PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Universal PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "AD Seara PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Santo Inácio",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pentecostal Filhos de Sião Santo Inácio",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Vila Roca",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Vila Roca Armazém Cusino",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Vila Claudete Antiga",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Casinhas 1ª Etapa (Até Marcelino Reboque)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Casinhas 1ª Etapa (Direita após SENAI)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Casinhas 2ª Etapa",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Garapú 1 (1º Modelo Até Nova Era)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Garapú Espaço Cidadania",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Garapú 2 (Nova Era Até 2º Modelo)",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Garapú Campo de Aranha",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Garapú 3 (2º Modelo Até Flamenguinho)",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Garapú 3 Após Flamenguinho",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Garapú Em frente Ao Shopping",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Garapú VILA DA CONEST",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Comunidade Madri Iva (Subida do Shopping)",
+    "valor": 13.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Rosário",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "SEST-SENAT (Rosário)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Agodoais Sentido Ipojuca",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Agodoais Sentido Praia",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Serraria",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Serraria Pista",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Fábrica Tephane (Centro)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Fábrica PepsiCo",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Fábrica Ball (antiga REXAM)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Fábrica Camil(Próx. a SOLAR)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Fábrica Urbano(Próx. a PepsiCo)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Fábrica Amcor (Próx. a PepsiCo)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Fábrica Coca-Cola Solar Suape",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Massangana",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pista Preta (Vila Harminio)",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pista Preta (Alto Macaíba)",
+    "valor": 47.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Burrama/Lote 7/Quilombola",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Engenho Novo Até a STATUS",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Engenho Novo Até o Posto",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Engenho Novo Até a SETRE",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Engenho Novo RECANTO DO PARAÍSO",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Águia American Club Br-101",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Charneca Parte baixa",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Charneca Parte Alta",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Charneca Corgo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Charneca Cajueiro",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Novo horizonte (Principais)",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Novo Horizonte (Dificil Acesso)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Alto dos Funcionários",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Fazenda casa Branca - Pirapama",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pirapama Parte Baixa",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pirapama Rua da Barragem",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pirapama Parte Alta",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pirapama CIDA PARK",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pirapama Mangueirinha",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pirapama TURURU",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Barbalho 1 e 2",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Barbalho em frente a lagoa",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Empresa Bauminas Estrada de Pirapama",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Empresa CONEGE Estrada de Pirapama (Antiga uninassau)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Granja Pajeú",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Castelo Recepções",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "SESI Cabo",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Vila do SESI",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Rosa do Vento Chacara SHEKINÁ",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "CONE antes do Armazena",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Hospital Dom Helder Câmara",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Armazena Em frente ao Dom Helder",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Loginvest (TUPAN) BR-101",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Americanas BR-101",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "AMAZON BR-101",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "FotLev Ponte dos Carvalhos",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "CONE Ponte dos Carvalhos",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ponte dos Carvalhos",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ponte dos Carvalhos Vila nova por tras da fortlev",
+    "valor": 46.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ponte dos Carvalhos Terminal de ônibus Nova Era",
+    "valor": 46.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ponte dos Carvalhos Praça Marcos freire",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ponte dos Carvalhos Cemitério",
+    "valor": 46.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ponte dos Carvalhos Alto do sol",
+    "valor": 46.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ponte dos Carvalhos Santo Estevão",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ponte dos Carvalhos Maternidade",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pontezinha",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Mercês",
+    "valor": 60.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Mercês Rua do Ferreiro",
+    "valor": 60.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Mercês Poços",
+    "valor": 67.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Bom Jesus até a Usina",
+    "valor": 60.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gurjaú",
+    "valor": 76.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Pau Santo",
+    "valor": 132.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Utinga",
+    "valor": 74.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Engenho Castelo",
+    "valor": 90.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Engenho Universo",
+    "valor": 90.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Sebastian Pol",
+    "valor": 90.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Sabiá",
+    "valor": 90.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Usina Liberdade",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Tapojí de cima",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Tapojí de Baixo",
+    "valor": 130.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Arariba de Cima",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Arariba de Baixo",
+    "valor": 130.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Jussaral",
+    "valor": 202.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Massauassu",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Tabatinga até o arruado",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Tabatinga após o arruado",
+    "valor": 76.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú Bar do thriller",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú Bar do Mário",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú Arco Mix",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú Hotel Canários",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú Maresia",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú até Escola Modelo",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú loteamento Águas Cumpridas",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú Jaqueira",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú Pantanal",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Gaibú Areal",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Enseadas dos Corais",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Enseadas dos Corais Pentecostal Filhos de Sião",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Enseadas dos Corais Setor 4",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Suape",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Suape Hotel Vila Galé",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Suape Paraíso",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Suape Lagoa do Zumbi",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Suape TIRIRI",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Suape Bar do Doido",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Suape Até Água Mineral",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Suape Sê Povo Entrada Bar do Doido",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Calhetas",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Nazaré",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Itapuama",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Itapuama Restaurante Côco Verde",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Xaréu",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Paiva (Pedágio Incluso)",
+    "valor": 75.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Amanco (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Shineray (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape POSTO SHELL (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Dexco (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Pamesa (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Estaleiro (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Refinaria LESTE (Pedágio Incluso)",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape SuperGas (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Ultragás (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Liquigás (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Tecon (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Bunge (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape Termope (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Porto de Suape UltraCargo (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Praia de Muro Alto",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Praia de Porto de Galinhas",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Praia de Maracaípe",
+    "valor": 118.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Praia de Serrambi",
+    "valor": 160.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Praia do CUPE",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-UPA24h Ipojuca",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Vila do Estaleiro",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Centro",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Maternidade",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Rurópolis",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Eng Maranhão",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Nossa Senhora do Ó",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Ipojuca-Camela",
+    "valor": 104.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Tamandaré",
+    "valor": 237.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Sirinhaém",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Barra de Sirinhaém",
+    "valor": 167.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Rio Formoso",
+    "valor": 181.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Barreiros",
+    "valor": 244.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "São José da Coroa Grande",
+    "valor": 279.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Curcurana",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Barra de Jangada",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Barra de Jangada-Mercado Leve Mais",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Barra de Jangada-UPA24h",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Barra de Jangada-Terminal de Ônibus",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Barra de Jangada-Marinas",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Sotave",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Comportas",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Vitarella",
+    "valor": 58.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "cajueiro Seco",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Lote Garapú 2 (Lote Dona Amara)",
+    "destino": "Cajueiro Seco-T.i",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  }
+]

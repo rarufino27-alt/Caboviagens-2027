@@ -1,0 +1,1949 @@
+{
+  "Prazeres": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Prazeres-Hospital Memorial guararapes": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 55.99
+  },
+  "Prazeres-Coca-Cola": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 55.99
+  },
+  "Prazeres-Logistica Armazena 1": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 55.99
+  },
+  "Prazeres-Churrascaria Ponto gaúcho": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Prazeres-Estação do Metrô": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Prazeres-INIFG": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Prazeres-ATACADÃO": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Prazeres-ASSAI": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Prazeres-Radio Maranata": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Shopping Guararapes": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Muribeca": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 83.99
+  },
+  "Muribeca-Salão das Testemunhas de Jeová": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 83.99
+  },
+  "Muribeca-Integração": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 90.99
+  },
+  "Muribeca-Loteamento Nova Prazeres": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 83.99
+  },
+  "Muribeca-Dos Guararapes": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 97.99
+  },
+  "Muribeca-Muribequinha": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Marcos Freire": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 90.99
+  },
+  "Zumbi do Pacheco": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 90.99
+  },
+  "IBURA DE BAIXO": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 90.99
+  },
+  "IBURA-UR-11": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 90.99
+  },
+  "Dois Carneiros": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 95.19
+  },
+  "Pacheco": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 106.39
+  },
+  "Jaboatão-Centro": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 118.99
+  },
+  "Jaboatão-Socorro": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Jaboatão-Sucupira": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Jaboatão-Cavaleiro": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Jaboatão-Vila Rica": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Jaboatão-Santo Aleixo": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Jaboatão-Hospital Memorial Jaboatão": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 118.99
+  },
+  "Jaboatão-Manassu": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 139.99
+  },
+  "Barro": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 90.99
+  },
+  "Candeias": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Candeias-Dom Helder": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 69.99
+  },
+  "Candeias-Condominio Candeias Ville": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 69.99
+  },
+  "Candeias-Condominio Ecovila Praia": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 69.99
+  },
+  "Candeias-Churrascaria Boi Brasa": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 67.19
+  },
+  "Candeias-Betos Bar": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Candeias-Bar da Galinha": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 62.99
+  },
+  "Piedade": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 69.99
+  },
+  "Piedade-Laça Burguer": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 69.99
+  },
+  "Piedade-Pão de Açucar": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 69.99
+  },
+  "Piedade-LOUGE": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 69.99
+  },
+  "Porta Larga": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 69.99
+  },
+  "Hospital da Aeronáutica Recife": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 83.99
+  },
+  "Boa Viagem Pracinha": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 83.99
+  },
+  "Boa Viagem Parque Dona Lindú": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 83.99
+  },
+  "Boa Viagem Entre Amigos Restaurante": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 83.99
+  },
+  "Boa Viagem Pizzaria Capitão Gancho": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 83.99
+  },
+  "Boa Viagem Hospital Alfa": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 83.99
+  },
+  "Boa Viagem Carrefur": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 83.99
+  },
+  "Shopping Recife": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 97.99
+  },
+  "Boa Viagem-Segundo Jardim": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 97.99
+  },
+  "Boa Viagem-Hospital Português": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 97.99
+  },
+  "Aeroporto do Recife": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 90.99
+  },
+  "Recife-Avenida Recife": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 97.99
+  },
+  "Recife-Avenida Recife Restaurante Sal e brasa": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 97.99
+  },
+  "Recife-IPSEP": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 97.99
+  },
+  "Recife-Areias": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 97.99
+  },
+  "Recife-Jardim São Paulo": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 104.99
+  },
+  "PINA": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "PINA-INSS": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Shopping RIO MAR": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "PINA-JCPM": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "PINA-Restaurante Caldinho do Nenen": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "PINA-Teatro Barreto Junior": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "PINA-Hospital HapVida NotreDame Intermédica": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Brasilia Teimosa": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Brasilia Teimosa-Buraco da Véia": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Imbiribeira até a ponte": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 97.99
+  },
+  "Recife-Cabanga Iate Club": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Forte das 5 Pontas": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Camelodromo": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Cais de Santa Rita": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Marco Zero": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Classic Hall": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Recife-Centro": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Afogados": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Shopping Boa Vista-Recife": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Mercado São josé": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Dantas Barreto": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Santo Amaro": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 118.99
+  },
+  "Recife-Joana Bezerra": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Tejipió": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 104.99
+  },
+  "Recife-Cemitério Parque das FLores": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 104.99
+  },
+  "Recife-Hospital Português Agamenon": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Casa Amarela": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Shopping Plaza Casa Forte-Recife": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Recife-Hospital Correia Picanço": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Recife-Hospital Ulisses Pernambucano": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Recife-Hospital Maria Lucinda": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Recife-Hospital HapVida Casa Forte": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Recife-Hospital Otávio de freitas": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 104.99
+  },
+  "Recife-Hospital do Servidor": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Recife-Hospital da Restauração": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 118.99
+  },
+  "Recife-Hospital Esperança": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Hospital HapVida Ilha do Leite": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Hospital HapVida Ariano Suassuna": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Hospital HapVida Vasco Lucena": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 118.99
+  },
+  "Recife-Hospital HapVida Capibaribe": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 118.99
+  },
+  "Recife-Hospital HapVida Espinheiro": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 118.99
+  },
+  "Recife-Hospital HapVida NotreDame Intermédica-Espinheiro": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 118.99
+  },
+  "Recife-Hospital do Câncer": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Shopping Outlet Recife Br-232-Recife": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 139.99
+  },
+  "Recife-TIP Curado": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Recife-CEASA": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Hospital da Mulher BR-101": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Horto de Dois Irmãos ZOOLÓGICO": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Recife-UFPE Varzéa": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-Hospital das Clínicas": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 111.99
+  },
+  "Recife-UPA24h da Varzéa": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Recife-Estádio do Arruda": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 130.19
+  },
+  "Shopping Tacaruna-Recife": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 125.99
+  },
+  "Olinda": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 139.99
+  },
+  "Olinda-Rio Doce": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 153.99
+  },
+  "Olinda-Jardin Atlântico": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 144.19
+  },
+  "Olinda-Cidade Histórica": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 139.99
+  },
+  "Olinda-Peixinhos": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 139.99
+  },
+  "Olinda-Ouro Preto": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 139.99
+  },
+  "Olinda-Orla": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 139.99
+  },
+  "Shopping PATEO-Olinda": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 139.99
+  },
+  "Paulista": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 184.79
+  },
+  "Jardim Paulista": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 167.99
+  },
+  "Paulista-Pau Amarelo": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 191.79
+  },
+  "Paulista-Janga": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 180.59
+  },
+  "Shopping Paulista Norte Way": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 181.99
+  },
+  "Maria Farinha": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 209.99
+  },
+  "Igarassu": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 202.99
+  },
+  "Itamaracá": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 265.99
+  },
+  "Itapissuma": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 223.99
+  },
+  "Abreu e Lima": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 174.99
+  },
+  "Goiana": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 349.99
+  },
+  "Camaragibe": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 153.99
+  },
+  "São Lourenço da Mata": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 188.99
+  },
+  "Paudalho": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 237.99
+  },
+  "Carpina": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 279.99
+  },
+  "Nazaré da Mata": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 307.99
+  },
+  "Lagoa do Carro": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 307.99
+  },
+  "Limoeiro": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 391.99
+  },
+  "João Alfredo": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 559.99
+  },
+  "Bom Jardim": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 558.59
+  },
+  "Surubim": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 671.99
+  },
+  "Tracunhaém": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 391.99
+  },
+  "Escada": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 97.99
+  },
+  "Frexeiras": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 139.99
+  },
+  "Primavera": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 167.99
+  },
+  "Amaraji": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 209.99
+  },
+  "Chã Grande": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 293.99
+  },
+  "Ribeirão": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 181.99
+  },
+  "Cortês": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 279.99
+  },
+  "Barra de Guabiraba": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 321.99
+  },
+  "Bonito": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 419.99
+  },
+  "Gameleira": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 223.99
+  },
+  "Joaquim Nabuco": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 251.99
+  },
+  "Palmares": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 258.99
+  },
+  "Catende": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 391.99
+  },
+  "Quipapá": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 489.99
+  },
+  "Garanhuns": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 713.99
+  },
+  "Moreno": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 139.99
+  },
+  "Bonança": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 188.99
+  },
+  "Vitória de Santo Antão": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 237.99
+  },
+  "Pombos": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 265.99
+  },
+  "Gravatá": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 307.99
+  },
+  "Bezerros": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 391.99
+  },
+  "Sairé": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 419.99
+  },
+  "Camocim de São Félix": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 447.99
+  },
+  "Caruaru": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 517.99
+  },
+  "Toritama": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 587.99
+  },
+  "Santa Cruz do Capibaribe": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 657.99
+  },
+  "Arcoverde": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 867.99
+  },
+  "Maceió AL": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 769.99
+  },
+  "Maragogí AL": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 377.99
+  },
+  "Porto de Pedras AL": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 489.99
+  },
+  "Tatuamunha AL": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 489.99
+  },
+  "João Pessoa PB": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 531.99
+  },
+  "Salvador BA": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 2519.99
+  },
+  "Aracajú SE": {
+    "origens": [
+      "Centro do Cabo",
+      "Cohab",
+      "Bairro São Francisco Alto",
+      "Bairro São Francisco Baixo",
+      "Padaria de Gilberto cruzeiro",
+      "Shopping Costa Dourada"
+    ],
+    "valor": 1819.99
+  }
+}

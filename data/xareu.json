@@ -1,0 +1,1298 @@
+[
+  {
+    "origem": "Xaréu",
+    "destino": "T.I Centro do Cabo",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Praça Theo Silva Centro do Cabo",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Rua São joão Centro do Cabo",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Hospital Mendo Sampaio (Mista)",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Clínica Amor & Saúde",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Hospital Infantil Centro do Cabo",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Hospital InfantoJuvenil Centro do Cabo",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Câmara dos vereadores do Centro do Cabo",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Mauriti",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Torrinha Baixa",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Torrinha Alta",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Malaquias Baixo (inclui R. 5,9)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Malaquias Alto Área da IEADPE",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Malaquias Alto (R. 4,7,10...)",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Terminal de Ônibus da Cohab",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Posto de Saúde na Cohab",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "UPA24h na Cohab",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Rua Do Açude Cohab",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Rua Cristo Rei Cohab",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Bairro São Francisco PRAÇA",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Bairro São Francisco Alto dos Mirandas",
+    "valor": 55.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Bairro São Francisco Caixa D'água",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Bairro São Francisco Rua do Bicudo",
+    "valor": 55.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Bairro São Francisco Rua 53",
+    "valor": 55.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Bairro São Francisco Rua da Aurora",
+    "valor": 55.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Bela Vista Alta",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Bela Vista Baixa",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Cruzeiro",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Toca",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Rua 25 da Bela Vista",
+    "valor": 51.77,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Charnequinha Baixa",
+    "valor": 55.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Charnequinha Alta",
+    "valor": 55.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Charnequinha (Área da quadra e aredores)",
+    "valor": 55.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Charnequinha (R. 2 após área da quadra)",
+    "valor": 60.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Sapucaia",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Destilaria",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Comunidade da Destilaria",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Clube da Destilaria",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Vila Social",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Rua do Dique (Vila Social)",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Motel Intense Prime",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Condomínio em frente ao Intense",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "SAFPE PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "ATACADÃO PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "ASSAÍ PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "AD Seara PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Igreja do Amor PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Universal PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Santo Inácio",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pentecostal Filhos de Sião Santo Inácio",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Vila Roca",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Vila Roca Armazém Cusino",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Vila Claudete Antiga",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Casinhas 1ª Etapa (Até Marcelino Reboque)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Casinhas 1ª Etapa (Direita após SENAI)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Casinhas 2ª Etapa",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Garapú 1 (1º Modelo Até Nova Era)",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Garapú Espaço Cidadania",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Garapú 2 (Nova Era Até 2º Modelo)",
+    "valor": 57.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Garapú Campo de Aranha",
+    "valor": 57.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Garapú 3 (2º Modelo Até Flamenguinho)",
+    "valor": 61.57,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Garapú 3 Após Flamenguinho",
+    "valor": 65.77,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Garapú Em frente Ao Shopping",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Garapú VILA DA CONEST",
+    "valor": 58.77,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Comunidade Madri Iva (Subida do Shopping)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Rosário",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "SEST-SENAT (Rosário)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Agodoais Sentido Ipojuca",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Agodoais Sentido Praia",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Serraria",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Serraria Pista",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Fábrica Tephane (Centro)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Fábrica PepsiCo",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Fábrica Ball (antiga REXAM)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Fábrica Camil(Próx. a SOLAR)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Fábrica Urbano(Próx. a PepsiCo)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Fábrica Amcor (Próx. a PepsiCo)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Fábrica Coca-Cola Solar Suape",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Massangana",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pista Preta (Vila Harminio)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pista Preta (Alto Macaíba)",
+    "valor": 83.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Burrama/Lote 7/Quilombola",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Engenho Novo Até a STATUS",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Engenho Novo Até o Posto",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Engenho Novo Até a SETRE",
+    "valor": 76.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Engenho Novo RECANTO DO PARAÍSO",
+    "valor": 95.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Águia American Club Br-101",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Charneca Parte baixa",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Charneca Parte Alta",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Charneca Corgo",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Charneca Cajueiro",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Novo horizonte (Principais)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Novo Horizonte (Dificil Acesso)",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Alto dos Funcionários",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Fazenda casa Branca - Pirapama",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pirapama Parte Baixa",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pirapama Rua da Barragem",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pirapama Parte Alta",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pirapama CIDA PARK",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pirapama Mangueirinha",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pirapama TURURU",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Barbalho 1 e 2",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Barbalho em frente a lagoa",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Empresa Bauminas Estrada de Pirapama",
+    "valor": 60.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Empresa CONEGE Estrada de Pirapama (Antiga uninassau)",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Granja Pajeú",
+    "valor": 85.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Castelo Recepções",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "SESI Cabo",
+    "valor": 57.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Vila do SESI",
+    "valor": 57.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Rosa do Vento Chacara SHEKINÁ",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "CONE antes do Armazena",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Hospital Dom Helder Câmara",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Armazena Em frente ao Dom Helder",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Loginvest (TUPAN) BR-101",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Americanas BR-101",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "AMAZON BR-101",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "FotLev Ponte dos Carvalhos",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "CONE Ponte dos Carvalhos",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ponte dos Carvalhos",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ponte dos Carvalhos Vila nova por tras da fortlev",
+    "valor": 92.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ponte dos Carvalhos Terminal de ônibus Nova Era",
+    "valor": 92.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ponte dos Carvalhos Praça Marcos freire",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ponte dos Carvalhos Cemitério",
+    "valor": 92.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ponte dos Carvalhos Alto do sol",
+    "valor": 92.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ponte dos Carvalhos Santo Estevão",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ponte dos Carvalhos Maternidade",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pontezinha",
+    "valor": 95.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Mercês",
+    "valor": 92.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Mercês Rua do Ferreiro",
+    "valor": 92.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Mercês Poços",
+    "valor": 99.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Bom Jesus até a Usina",
+    "valor": 90.96,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gurjaú",
+    "valor": 109.16,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Pau Santo",
+    "valor": 165.16,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Utinga",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Engenho Castelo",
+    "valor": 121.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Engenho Universo",
+    "valor": 121.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Sebastian Pol",
+    "valor": 121.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Sabiá",
+    "valor": 121.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Usina Liberdade",
+    "valor": 142.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Tapojí de cima",
+    "valor": 170.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Tapojí de Baixo",
+    "valor": 160.96,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Arariba de Cima",
+    "valor": 170.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Arariba de Baixo",
+    "valor": 160.96,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Jussaral",
+    "valor": 233.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Massauassu",
+    "valor": 170.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Tabatinga até o arruado",
+    "valor": 121.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Tabatinga após o arruado",
+    "valor": 135.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gaibú Bar do thriller",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gaibú Bar do Mário",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gaibú Arco Mix",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gaibú Hotel Canários",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gaibú Maresia",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gaibú até Escola Modelo",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gaibú loteamento Águas Cumpridas",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gaibú Jaqueira",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gaibú Pantanal",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Gaibú Areal",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Enseadas dos Corais Pentecostal Filhos de Sião",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Enseadas dos Corais Setor 4",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Suape",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Suape Hotel Vila Galé",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Suape Paraíso",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Suape Lagoa do Zumbi",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Suape TIRIRI",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Suape Bar do Doido",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Suape Até Água Mineral",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Suape Sê Povo Entrada Bar do Doido",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Nazaré",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Itapuama",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Itapuama Restaurante Côco Verde",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Xaréu",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Paiva (Pedágio não Incluso)",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Amanco (Pedágio Incluso)",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Shineray (Pedágio Incluso)",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape POSTO SHELL (Pedágio Incluso)",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Dexco (Pedágio Incluso)",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Pamesa (Pedágio Incluso)",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Estaleiro (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Refinaria LESTE (Pedágio Incluso)",
+    "valor": 120.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape SuperGas (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Ultragás (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Liquigás (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Tecon (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Bunge (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape Termope (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Porto de Suape UltraCargo (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Praia de Muro Alto",
+    "valor": 142.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Praia de Porto de Galinhas",
+    "valor": 156.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Praia de Maracaípe",
+    "valor": 163.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Praia de Serrambi",
+    "valor": 205.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Praia do CUPE",
+    "valor": 142.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-UPA24h Ipojuca",
+    "valor": 86.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Vila do Estaleiro",
+    "valor": 86.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Centro",
+    "valor": 93.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Maternidade",
+    "valor": 93.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Rurópolis",
+    "valor": 97.96,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Eng Maranhão",
+    "valor": 128.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Nossa Senhora do Ó",
+    "valor": 128.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Ipojuca-Camela",
+    "valor": 149.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Tamandaré",
+    "valor": 282.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Sirinhaém",
+    "valor": 184.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Barra de Sirinhaém",
+    "valor": 212.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Rio Formoso",
+    "valor": 226.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Barreiros",
+    "valor": 289.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "São José da Coroa Grande",
+    "valor": 324.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Curcurana (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Barra de Jangada (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Barra de Jangada-Mercado Leve Mais (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Barra de Jangada-UPA24h (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Barra de Jangada-Terminal de Ônibus (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Barra de Jangada-Marinas (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Sotave (Pedágio incluso)",
+    "valor": 109.16,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Comportas",
+    "valor": 102.16,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Vitarella",
+    "valor": 104.96,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "cajueiro Seco",
+    "valor": 109.16,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Xaréu",
+    "destino": "Cajueiro Seco-T.i",
+    "valor": 109.16,
+    "regiao": "Cabo"
+  }
+]

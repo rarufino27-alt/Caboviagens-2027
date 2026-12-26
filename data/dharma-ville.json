@@ -1,0 +1,1364 @@
+[
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Centro do Cabo",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "T.I Centro do Cabo",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Praça Theo Silva Centro do Cabo",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Rua São joão Centro do Cabo",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Hospital Mendo Sampaio (Mista)",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Clínica Amor & Saúde",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Hospital Infantil Centro do Cabo",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Hospital InfantoJuvenil Centro do Cabo",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Câmara dos vereadores do Centro do Cabo",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Mauriti",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Torrinha Baixa",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Torrinha Alta",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Malaquias Baixo (inclui R. 5,9)",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Malaquias Alto Área da IEADPE",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Malaquias Alto (R. 4,7,10...)",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Cohab Antes da Passira",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Cohab Após a Passira",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Terminal de Ônibus da Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Posto de Saúde na Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "UPA24h na Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Rua Do Açude Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Rua Cristo Rei Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bairro São Francisco PRAÇA",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bairro São Francisco Baixo",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bairro São Francisco Alto",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bairro São Francisco Alto Rua 52, 28 e tv.",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bairro São Francisco Alto dos Mirandas",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bairro São Francisco Caixa D'água",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bairro São Francisco Rua do Bicudo",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bairro São Francisco Rua 53",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bairro São Francisco Rua da Aurora",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bela Vista Alta",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bela Vista Baixa",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Cruzeiro",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Padaria de Gilberto cruzeiro",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Toca",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Rua 25 da Bela Vista",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Charnequinha Baixa",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Charnequinha Alta",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Charnequinha (Área da quadra e aredores)",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Charnequinha (R. 2 após área da quadra)",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Sapucaia",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Destilaria",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Comunidade da Destilaria",
+    "valor": 26.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Clube da Destilaria",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Vila Social",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Rua do Dique (Vila Social)",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Motel Intense Prime",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Condomínio em frente ao Intense",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "SAFPE PE-60",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "ATACADÃO PE-60",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "ASSAÍ PE-60",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Igreja do Amor PE-60",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Universal PE-60",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "AD Seara PE-60",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Santo Inácio",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pentecostal Filhos de Sião Santo Inácio",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Vila Roca",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Vila Roca Armazém Cusino",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Vila Claudete Antiga",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Casinhas 1ª Etapa (Até Marcelino Reboque)",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Casinhas 1ª Etapa (Direita após SENAI)",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Casinhas 2ª Etapa",
+    "valor": 26.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Garapú 1 (1º Modelo Até Nova Era)",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Garapú Espaço Cidadania",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Garapú 2 (Nova Era Até 2º Modelo)",
+    "valor": 26.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Garapú Campo de Aranha",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Garapú 3 (2º Modelo Até Flamenguinho)",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Garapú 3 Após Flamenguinho",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Garapú Em frente Ao Shopping",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Lote Garapú 2 (Lote Dona Amara)",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Garapú VILA DA CONEST",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Comunidade Madri Iva (Subida do Shopping)",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Rosário",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "SEST-SENAT (Rosário)",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Agodoais Sentido Ipojuca",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Agodoais Sentido Praia",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Serraria",
+    "valor": 40.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Serraria Pista",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Fábrica Tephane (Centro)",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Fábrica PepsiCo",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Fábrica Ball (antiga REXAM)",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Fábrica Camil(Próx. a SOLAR)",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Fábrica Urbano(Próx. a PepsiCo)",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Fábrica Amcor (Próx. a PepsiCo)",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Fábrica Coca-Cola Solar Suape",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Massangana",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pista Preta (Vila Harminio)",
+    "valor": 40.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pista Preta (Alto Macaíba)",
+    "valor": 50.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Burrama/Lote 7/Quilombola",
+    "valor": 47.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Engenho Novo Até a STATUS",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Engenho Novo Até o Posto",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Engenho Novo Até a SETRE",
+    "valor": 36.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Engenho Novo RECANTO DO PARAÍSO",
+    "valor": 58.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Águia American Club Br-101",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Charneca Parte baixa",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Charneca Parte Alta",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Charneca Corgo",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Charneca Cajueiro",
+    "valor": 40.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Novo horizonte (Principais)",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Novo Horizonte (Dificil Acesso)",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Alto dos Funcionários",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Fazenda casa Branca - Pirapama",
+    "valor": 36.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pirapama Parte Baixa",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pirapama Rua da Barragem",
+    "valor": 40.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pirapama Parte Alta",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pirapama CIDA PARK",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pirapama Mangueirinha",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pirapama TURURU",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Barbalho 1 e 2",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Barbalho em frente a lagoa",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Empresa Bauminas Estrada de Pirapama",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Empresa CONEGE Estrada de Pirapama (Antiga uninassau)",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Granja Pajeú",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Castelo Recepções",
+    "valor": 58.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "SESI Cabo",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Vila do SESI",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Rosa do Vento Chacara SHEKINÁ",
+    "valor": 40.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "CONE antes do Armazena",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Hospital Dom Helder Câmara",
+    "valor": 36.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Armazena Em frente ao Dom Helder",
+    "valor": 36.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Loginvest (TUPAN) BR-101",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Americanas BR-101",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "AMAZON BR-101",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "FotLev Ponte dos Carvalhos",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "CONE Ponte dos Carvalhos",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ponte dos Carvalhos",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ponte dos Carvalhos Vila nova por tras da fortlev",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ponte dos Carvalhos Terminal de ônibus Nova Era",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ponte dos Carvalhos Praça Marcos freire",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ponte dos Carvalhos Cemitério",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ponte dos Carvalhos Alto do sol",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ponte dos Carvalhos Santo Estevão",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ponte dos Carvalhos Maternidade",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pontezinha",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Mercês",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Mercês Rua do Ferreiro",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Mercês Poços",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Bom Jesus até a Usina",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gurjaú",
+    "valor": 79.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Pau Santo",
+    "valor": 135.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Utinga",
+    "valor": 76.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Engenho Castelo",
+    "valor": 93.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Engenho Universo",
+    "valor": 93.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Sebastian Pol",
+    "valor": 93.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Sabiá",
+    "valor": 93.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Usina Liberdade",
+    "valor": 114.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Tapojí de cima",
+    "valor": 142.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Tapojí de Baixo",
+    "valor": 132.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Arariba de Cima",
+    "valor": 142.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Arariba de Baixo",
+    "valor": 132.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Jussaral",
+    "valor": 205.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Massauassu",
+    "valor": 142.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Tabatinga até o arruado",
+    "valor": 65.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Tabatinga após o arruado",
+    "valor": 79.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú Bar do thriller",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú Bar do Mário",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú Arco Mix",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú Hotel Canários",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú Maresia",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú até Escola Modelo",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú loteamento Águas Cumpridas",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú Jaqueira",
+    "valor": 58.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú Pantanal",
+    "valor": 58.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Gaibú Areal",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Enseadas dos Corais",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Enseadas dos Corais Pentecostal Filhos de Sião",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Enseadas dos Corais Setor 4",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Suape",
+    "valor": 58.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Suape Hotel Vila Galé",
+    "valor": 58.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Suape Paraíso",
+    "valor": 72.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Suape Lagoa do Zumbi",
+    "valor": 86.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Suape TIRIRI",
+    "valor": 72.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Suape Bar do Doido",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Suape Até Água Mineral",
+    "valor": 58.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Suape Sê Povo Entrada Bar do Doido",
+    "valor": 72.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Calhetas",
+    "valor": 72.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Nazaré",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Itapuama",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Itapuama Restaurante Côco Verde",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Xaréu",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Paiva (Pedágio Incluso)",
+    "valor": 78.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Amanco (Pedágio Incluso)",
+    "valor": 72.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Shineray (Pedágio Incluso)",
+    "valor": 72.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape POSTO SHELL (Pedágio Incluso)",
+    "valor": 72.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Dexco (Pedágio Incluso)",
+    "valor": 72.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Pamesa (Pedágio Incluso)",
+    "valor": 72.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Estaleiro (Pedágio Incluso)",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Refinaria LESTE (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape SuperGas (Pedágio Incluso)",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Ultragás (Pedágio Incluso)",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Liquigás (Pedágio Incluso)",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Tecon (Pedágio Incluso)",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Bunge (Pedágio Incluso)",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape Termope (Pedágio Incluso)",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Porto de Suape UltraCargo (Pedágio Incluso)",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Praia de Muro Alto",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Praia de Porto de Galinhas",
+    "valor": 114.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Praia de Maracaípe",
+    "valor": 121.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Praia de Serrambi",
+    "valor": 163.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Praia do CUPE",
+    "valor": 100.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-UPA24h Ipojuca",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Vila do Estaleiro",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Centro",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Maternidade",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Rurópolis",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Eng Maranhão",
+    "valor": 86.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Nossa Senhora do Ó",
+    "valor": 86.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Ipojuca-Camela",
+    "valor": 107.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Tamandaré",
+    "valor": 240.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Sirinhaém",
+    "valor": 142.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Barra de Sirinhaém",
+    "valor": 170.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Rio Formoso",
+    "valor": 184.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Barreiros",
+    "valor": 247.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "São José da Coroa Grande",
+    "valor": 282.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Curcurana",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Barra de Jangada",
+    "valor": 65.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Barra de Jangada-Mercado Leve Mais",
+    "valor": 65.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Barra de Jangada-UPA24h",
+    "valor": 65.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Barra de Jangada-Terminal de Ônibus",
+    "valor": 65.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Barra de Jangada-Marinas",
+    "valor": 65.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Sotave",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Comportas",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Vitarella",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "cajueiro Seco",
+    "valor": 65.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Loteamento DHARMA VILLE",
+    "destino": "Cajueiro Seco-T.i",
+    "valor": 65.79,
+    "regiao": "Cabo"
+  }
+]

@@ -1,0 +1,1310 @@
+[
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "T.I Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Praça Theo Silva Centro do Cabo",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Rua São joão Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Hospital Mendo Sampaio (Mista)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Clínica Amor & Saúde",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Hospital Infantil Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Hospital InfantoJuvenil Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Câmara dos vereadores do Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Mauriti",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Torrinha Baixa",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Torrinha Alta",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Malaquias Baixo (inclui R. 5,9)",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Malaquias Alto Área da IEADPE",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Malaquias Alto (R. 4,7,10...)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Terminal de Ônibus da Cohab",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Posto de Saúde na Cohab",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "UPA24h na Cohab",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Rua do Açude Cohab",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Rua Cristo Rei Cohab",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Bairro São Francisco PRAÇA",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Bairro São Francisco Alto dos Mirandas",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Bairro São Francisco Caixa D'água",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Bairro São Francisco Rua do Bicudo",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Bairro São Francisco Rua 53",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Bairro São Francisco Rua da Aurora",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Bela Vista Alta",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Bela Vista Baixa",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Cruzeiro",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Padaria de Gilberto cruzeiro",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Toca",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Rua 25 da Bela Vista",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Charnequinha Baixa",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Charnequinha Alta",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Charnequinha (Área da quadra e aredores)",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Charnequinha (R. 2 após área da quadra)",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Sapucaia",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Destilaria",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Comunidade da Destilaria",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Clube da Destilaria",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Vila Social",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Rua do Dique (Vila Social)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Condomínio em frente ao Intense",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Motel Intense Prime",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "SAFPE PE-60",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "ATACADÃO PE-60",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "ASSAÍ PE-60",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Igreja do Amor PE-60",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Universal PE-60",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "AD Seara PE-60",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Santo Inácio",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Vila Roca",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Vila Roca Armazém Cusino",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Vila Claudete Antiga",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Casinhas 1ª Etapa (Até Marcelino Reboque)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Casinhas 1ª Etapa (Direita após SENAI)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Casinhas 2ª Etapa",
+    "valor": 29.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Garapú 1 (1º Modelo Até Nova Era)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Garapú Espaço Cidadania",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Garapú 2 (Nova Era Até 2º Modelo)",
+    "valor": 29.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Garapú Campo de Aranha",
+    "valor": 29.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Garapú 3 (2º Modelo Até Flamenguinho)",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Garapú 3 Após Flamenguinho",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Garapú Em frente Ao Shopping",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Garapú VILA DA CONEST",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Comunidade Madri Iva (Subida do Shopping)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Rosário",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "SEST-SENAT (Rosário)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Agodoais Sentido Ipojuca",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Agodoais Sentido Praia",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Serraria",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Serraria Pista",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Fábrica Tephane (Centro)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Fábrica PepsiCo",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Fábrica Ball (antiga REXAM)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Fábrica Camil(Próx. a SOLAR)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Fábrica Urbano(Próx. a PepsiCo)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Fábrica Amcor (Próx. a PepsiCo)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Fábrica Coca-Cola Solar Suape",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Massangana",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Pista Preta (Vila Harminio)",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Pista Preta (Alto Macaíba)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Burrama/Lote 7/Quilombola",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Engenho Novo Até a STATUS",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Engenho Novo Até o Posto",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Engenho Novo Até a SETRE",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Engenho Novo RECANTO DO PARAÍSO",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Águia American Club Br-101",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Charneca Parte baixa",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Charneca Parte Alta",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Charneca Corgo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Charneca Cajueiro",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Novo horizonte",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Alto dos Funcionários",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Fazenda casa Branca - Pirapama",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Pirapama Parte Baixa",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Pirapama Rua da Barragem",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Pirapama Parte Alta",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Pirapama CIDA PARK",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Pirapama Mangueirinha",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Pirapama TURURU",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Barbalho 1 e 2",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Barbalho em frente a lagoa",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Empresa Bauminas Estrada de Pirapama",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Empresa CONEGE Estrada de Pirapama (Antiga uninassau)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Granja Pajeú",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Castelo Recepções",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "SESI Cabo",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Vila do SESI",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Rosa do Vento Chacara SHEKINÁ",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "CONE antes do Armazena",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Hospital Dom Helder Câmara",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Armazena Em frente ao Dom Helder",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Loginvest (TUPAN) BR-101",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Americanas BR-101",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "AMAZON BR-101",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "FotLev Ponte dos Carvalhos",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "CONE Ponte dos Carvalhos",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ponte dos Carvalhos",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ponte dos Carvalhos Vila nova por tras da fortlev",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ponte dos Carvalhos Terminal de ônibus Nova Era",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ponte dos Carvalhos Praça Marcos freire",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ponte dos Carvalhos Cemitério",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ponte dos Carvalhos Alto do sol",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ponte dos Carvalhos Santo Estevão",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ponte dos Carvalhos Maternidade",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Pontezinha",
+    "valor": 46.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Mercês",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Mercês Rua do Ferreiro",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Mercês Poços",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Bom Jesus até a Usina",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gurjaú",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Pau Santo",
+    "valor": 125.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Utinga",
+    "valor": 60.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Engenho Castelo",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Engenho Universo",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Sebastian Pol",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Sabiá",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Usina Liberdade",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Tapojí de cima",
+    "valor": 125.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Tapojí de Baixo",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Arariba de Cima",
+    "valor": 125.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Arariba de Baixo",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Jussaral",
+    "valor": 181.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Massauassu",
+    "valor": 125.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Tabatinga até o arruado",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Tabatinga após o arruado",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú Bar do thriller",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú Bar do Mário",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú Arco Mix",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú Hotel Canários",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú Maresia",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú até Escola Modelo",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú loteamento Águas Cumpridas",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú Jaqueira",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú Pantanal",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Gaibú Areal",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Enseadas dos Corais",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Enseadas dos Corais Pentecostal Filhos de Sião",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Enseadas dos Corais Setor 4",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Suape",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Suape Hotel Vila Galé",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Suape Paraíso",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Suape Lagoa do Zumbi",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Suape TIRIRI",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Suape Bar do Doido",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Suape Até Água Mineral",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Suape Sê Povo Entrada Bar do Doido",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Calhetas",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Nazaré",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Itapuama",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Itapuama Restaurante Côco Verde",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Xaréu",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Paiva (Pedágio Incluso)",
+    "valor": 76.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Amanco (Pedágio Incluso)",
+    "valor": 74.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Shineray (Pedágio Incluso)",
+    "valor": 74.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape POSTO SHELL (Pedágio Incluso)",
+    "valor": 74.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Dexco (Pedágio Incluso)",
+    "valor": 74.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Pamesa (Pedágio Incluso)",
+    "valor": 74.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Estaleiro (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Refinaria LESTE (Pedágio Incluso)",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape SuperGas (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Ultragás (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Liquigás (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Tecon (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Bunge (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape Termope (Pedágio Incluso)",
+    "valor": 104.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Porto de Suape UltraCargo (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Praia de Muro Alto",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Praia de Porto de Galinhas",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Praia de Maracaípe",
+    "valor": 118.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Praia de Serrambi",
+    "valor": 160.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Praia do CUPE",
+    "valor": 90.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-UPA24h Ipojuca",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Vila do Estaleiro",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Centro",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Maternidade",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Rurópolis",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Eng Maranhão",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Nossa Senhora do Ó",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Ipojuca-Camela",
+    "valor": 104.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Tamandaré",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Sirinhaém",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Barra de Sirinhaém",
+    "valor": 167.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Rio Formoso",
+    "valor": 181.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Barreiros",
+    "valor": 244.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "São José da Coroa Grande",
+    "valor": 279.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Curcurana",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Barra de Jangada",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Barra de Jangada-Mercado Leve Mais",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Barra de Jangada-UPA24h",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Barra de Jangada-Terminal de Ônibus",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Barra de Jangada-Marinas",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Sotave",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Comportas",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Vitarella",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "cajueiro Seco",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Bairro São Francisco Alto",
+    "destino": "Cajueiro Seco-T.i",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  }
+]

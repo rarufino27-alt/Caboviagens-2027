@@ -1,0 +1,1298 @@
+[
+  {
+    "origem": "Itapuama",
+    "destino": "T.I Centro do Cabo",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Praça Theo Silva Centro do Cabo",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Rua São joão Centro do Cabo",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Hospital Mendo Sampaio (Mista)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Clínica Amor & Saúde",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Hospital Infantil Centro do Cabo",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Hospital InfantoJuvenil Centro do Cabo",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Câmara dos vereadores do Centro do Cabo",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Mauriti",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Torrinha Baixa",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Torrinha Alta",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Malaquias Baixo (inclui R. 5,9)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Malaquias Alto Área da IEADPE",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Malaquias Alto (R. 4,7,10...)",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Terminal de Ônibus da Cohab",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Posto de Saúde na Cohab",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "UPA24h na Cohab",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Rua Do Açude Cohab",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Rua Cristo Rei Cohab",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Bairro São Francisco PRAÇA",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Bairro São Francisco Alto dos Mirandas",
+    "valor": 50.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Bairro São Francisco Caixa D'água",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Bairro São Francisco Ruas 28 e 52",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Bairro São Francisco Rua do Bicudo",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Bairro São Francisco Rua 53",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Bairro São Francisco Rua da Aurora",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Bela Vista Alta",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Bela Vista Baixa",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Cruzeiro",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Toca",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Rua 25 da Bela Vista",
+    "valor": 50.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Charnequinha Baixa",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Charnequinha Alta",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Charnequinha (Área da quadra e aredores)",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Charnequinha (R. 2 após área da quadra)",
+    "valor": 55.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Sapucaia",
+    "valor": 50.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Destilaria",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Comunidade da Destilaria",
+    "valor": 51.77,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Clube da Destilaria",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Vila Social",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Rua do Dique (Vila Social)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Motel Intense Prime",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Condomínio em frente ao Intense",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "SAFPE PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "ATACADÃO PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "ASSAÍ PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "AD Seara PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Igreja do Amor PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Universal PE-60",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Santo Inácio",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pentecostal Filhos de Sião Santo Inácio",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Vila Roca",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Vila Roca Armazém Cusino",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Vila Claudete Antiga",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Casinhas 1ª Etapa (Até Marcelino Reboque)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Casinhas 1ª Etapa (Direita após SENAI)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Casinhas 2ª Etapa",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Garapú 1 (1º Modelo Até Nova Era)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Garapú Espaço Cidadania",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Garapú 2 (Nova Era Até 2º Modelo)",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Garapú Campo de Aranha",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Garapú 3 (2º Modelo Até Flamenguinho)",
+    "valor": 55.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Garapú 3 Após Flamenguinho",
+    "valor": 60.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Garapú Em frente Ao Shopping",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Garapú VILA DA CONEST",
+    "valor": 55.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Comunidade Madri Iva (Subida do Shopping)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Rosário",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "SEST-SENAT (Rosário)",
+    "valor": 48.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Agodoais Sentido Ipojuca",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Agodoais Sentido Praia",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Serraria",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Serraria Pista",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Fábrica Tephane (Centro)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Fábrica PepsiCo",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Fábrica Ball (antiga REXAM)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Fábrica Camil(Próx. a SOLAR)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Fábrica Urbano(Próx. a PepsiCo)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Fábrica Amcor (Próx. a PepsiCo)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Fábrica Coca-Cola Solar Suape",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Massangana",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pista Preta (Vila Harminio)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pista Preta (Alto Macaíba)",
+    "valor": 83.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Burrama/Lote 7/Quilombola",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Engenho Novo Até a STATUS",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Engenho Novo Até o Posto",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Engenho Novo Até a SETRE",
+    "valor": 76.97,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Engenho Novo RECANTO DO PARAÍSO",
+    "valor": 95.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Águia American Club Br-101",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Charneca Parte baixa",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Charneca Parte Alta",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Charneca Corgo",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Charneca Cajueiro",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Novo horizonte (Principais)",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Novo Horizonte (Dificil Acesso)",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Alto dos Funcionários",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Fazenda casa Branca - Pirapama",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pirapama Parte Baixa",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pirapama Rua da Barragem",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pirapama Parte Alta",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pirapama CIDA PARK",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pirapama Mangueirinha",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pirapama TURURU",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Barbalho 1 e 2",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Barbalho em frente a lagoa",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Empresa Bauminas Estrada de Pirapama",
+    "valor": 60.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Empresa CONEGE Estrada de Pirapama (Antiga uninassau)",
+    "valor": 53.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Granja Pajeú",
+    "valor": 85.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Castelo Recepções",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "SESI Cabo",
+    "valor": 57.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Vila do SESI",
+    "valor": 57.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Rosa do Vento Chacara SHEKINÁ",
+    "valor": 78.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "CONE antes do Armazena",
+    "valor": 74.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Hospital Dom Helder Câmara",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Armazena Em frente ao Dom Helder",
+    "valor": 81.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Loginvest (TUPAN) BR-101",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Americanas BR-101",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "AMAZON BR-101",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "FotLev Ponte dos Carvalhos",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "CONE Ponte dos Carvalhos",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ponte dos Carvalhos",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ponte dos Carvalhos Vila nova por tras da fortlev",
+    "valor": 92.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ponte dos Carvalhos Terminal de ônibus Nova Era",
+    "valor": 92.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ponte dos Carvalhos Praça Marcos freire",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ponte dos Carvalhos Cemitério",
+    "valor": 92.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ponte dos Carvalhos Alto do sol",
+    "valor": 92.37,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ponte dos Carvalhos Santo Estevão",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ponte dos Carvalhos Maternidade",
+    "valor": 88.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pontezinha",
+    "valor": 95.17,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Mercês",
+    "valor": 92.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Mercês Rua do Ferreiro",
+    "valor": 92.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Mercês Poços",
+    "valor": 99.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Bom Jesus até a Usina",
+    "valor": 90.96,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gurjaú",
+    "valor": 109.16,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Pau Santo",
+    "valor": 165.16,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Utinga",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Engenho Castelo",
+    "valor": 121.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Engenho Universo",
+    "valor": 121.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Sebastian Pol",
+    "valor": 121.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Sabiá",
+    "valor": 121.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Usina Liberdade",
+    "valor": 142.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Tapojí de cima",
+    "valor": 170.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Tapojí de Baixo",
+    "valor": 160.96,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Arariba de Cima",
+    "valor": 170.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Arariba de Baixo",
+    "valor": 160.96,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Jussaral",
+    "valor": 233.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Massauassu",
+    "valor": 170.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Tabatinga até o arruado",
+    "valor": 121.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Tabatinga após o arruado",
+    "valor": 135.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gaibú Bar do thriller",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gaibú Bar do Mário",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gaibú Arco Mix",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gaibú Hotel Canários",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gaibú Maresia",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gaibú até Escola Modelo",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gaibú loteamento Águas Cumpridas",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gaibú Jaqueira",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gaibú Pantanal",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Gaibú Areal",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Enseadas dos Corais Pentecostal Filhos de Sião",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Enseadas dos Corais Setor 4",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Suape",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Suape Hotel Vila Galé",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Suape Paraíso",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Suape Lagoa do Zumbi",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Suape TIRIRI",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Suape Bar do Doido",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Suape Até Água Mineral",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Suape Sê Povo Entrada Bar do Doido",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Nazaré",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Itapuama",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Itapuama Restaurante Côco Verde",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Paiva (Pedágio não Incluso)",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Amanco (Pedágio Incluso)",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Shineray (Pedágio Incluso)",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape POSTO SHELL (Pedágio Incluso)",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Dexco (Pedágio Incluso)",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Pamesa (Pedágio Incluso)",
+    "valor": 106.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Estaleiro (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Refinaria LESTE (Pedágio Incluso)",
+    "valor": 120.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape SuperGas (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Ultragás (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Liquigás (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Tecon (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Bunge (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape Termope (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Porto de Suape UltraCargo (Pedágio Incluso)",
+    "valor": 148.36,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Praia de Muro Alto",
+    "valor": 142.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Praia de Porto de Galinhas",
+    "valor": 156.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Praia de Maracaípe",
+    "valor": 163.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Praia de Serrambi",
+    "valor": 205.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Praia do CUPE",
+    "valor": 142.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-UPA24h Ipojuca",
+    "valor": 86.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Vila do Estaleiro",
+    "valor": 86.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Centro",
+    "valor": 93.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Maternidade",
+    "valor": 93.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Rurópolis",
+    "valor": 97.96,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Eng Maranhão",
+    "valor": 128.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Nossa Senhora do Ó",
+    "valor": 128.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Ipojuca-Camela",
+    "valor": 149.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Tamandaré",
+    "valor": 282.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Sirinhaém",
+    "valor": 184.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Barra de Sirinhaém",
+    "valor": 212.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Rio Formoso",
+    "valor": 226.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Barreiros",
+    "valor": 289.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "São José da Coroa Grande",
+    "valor": 324.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Curcurana (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Barra de Jangada (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Barra de Jangada-Mercado Leve Mais (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Barra de Jangada-UPA24h (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Barra de Jangada-Terminal de Ônibus (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Barra de Jangada-Marinas (Pedágio incluso)",
+    "valor": 100.76,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Sotave (Pedágio incluso)",
+    "valor": 109.16,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Comportas",
+    "valor": 102.16,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Vitarella",
+    "valor": 104.96,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "cajueiro Seco",
+    "valor": 109.16,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Itapuama",
+    "destino": "Cajueiro Seco-T.i",
+    "valor": 109.16,
+    "regiao": "Cabo"
+  }
+]

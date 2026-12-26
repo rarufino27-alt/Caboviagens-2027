@@ -1,0 +1,770 @@
+[
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "T.I Centro do Cabo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Praça Theo Silva Centro do Cabo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Rua São joão Centro do Cabo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Hospital Mendo Sampaio (Mista)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Clínica Amor & Saúde",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Hospital Infantil Centro do Cabo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Hospital InfantoJuvenil Centro do Cabo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Câmara dos vereadores do Centro do Cabo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Mauriti",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Torrinha Baixa",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Torrinha Alta",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Malaquias Baixo (inclui R. 5,9)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Malaquias Alto Área da IEADPE",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Malaquias Alto (R. 4,7,10...)",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Terminal de Ônibus da Cohab",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Posto de Saúde na Cohab",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "UPA24h na Cohab",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Rua Do Açude Cohab",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Rua Cristo Rei Cohab",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Bairro São Francisco PRAÇA",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Bairro São Francisco Alto dos Mirandas",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Bairro São Francisco Caixa D'água",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Bairro São Francisco Rua do Bicudo",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Bairro São Francisco Rua 53",
+    "valor": 36.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Bairro São Francisco Rua da Aurora",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Bela Vista Alta",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Bela Vista Baixa",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Cruzeiro",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Toca",
+    "valor": 36.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Rua 25 da Bela Vista",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Charnequinha Baixa",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Charnequinha Alta",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Charnequinha (Área da quadra e aredores)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Charnequinha (R. 2 após área da quadra)",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Sapucaia",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Destilaria",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Comunidade da Destilaria",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Clube da Destilaria",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Vila Social",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Rua do Dique (Vila Social)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Motel Intense Prime",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Condomínio em frente ao Intense",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "SAFPE PE-60",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "ATACADÃO PE-60",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "ASSAÍ PE-60",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "AD Seara PE-60",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Igreja do Amor PE-60",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Universal PE-60",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Santo Inácio",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Pentecostal Filhos de Sião Santo Inácio",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Vila Roca",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Vila Roca Armazém Cusino",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Vila Claudete Antiga",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Casinhas 1ª Etapa (Até Marcelino Reboque)",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Casinhas 1ª Etapa (Direita após SENAI)",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Casinhas 2ª Etapa",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Garapú 1 (1º Modelo Até Nova Era)",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Garapú Espaço Cidadania",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Garapú 2 (Nova Era Até 2º Modelo)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Garapú Campo de Aranha",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Garapú 3 (2º Modelo Até Flamenguinho)",
+    "valor": 46.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Garapú 3 Após Flamenguinho",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Garapú Em frente Ao Shopping",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Lote Garapú 2 (Lote Dona Amara)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Garapú VILA DA CONEST",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Comunidade Madri Iva (Subida do Shopping)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Rosário",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "SEST-SENAT (Rosário)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Agodoais Sentido Ipojuca",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Agodoais Sentido Praia",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Serraria",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Serraria Pista",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Fábrica Tephane (Centro)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Fábrica PepsiCo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Fábrica Ball (antiga REXAM)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Fábrica Camil(Próx. a SOLAR)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Fábrica Urbano(Próx. a PepsiCo)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Fábrica Amcor (Próx. a PepsiCo)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Fábrica Coca-Cola Solar Suape",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Massangana",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Pista Preta (Vila Harminio)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Pista Preta (Alto Macaíba)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Burrama/Lote 7/Quilombola",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Engenho Novo Até a STATUS",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Engenho Novo Até o Posto",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Engenho Novo Até a SETRE",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Engenho Novo RECANTO DO PARAÍSO",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Águia American Club Br-101",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Charneca Parte baixa",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Charneca Parte Alta",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Charneca Corgo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Charneca Cajueiro",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Novo horizonte (Principais)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Novo Horizonte (Dificil Acesso)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Alto dos Funcionários",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Fazenda casa Branca - Pirapama",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Pirapama Parte Baixa",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Pirapama Rua da Barragem",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Pirapama Parte Alta",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Pirapama CIDA PARK",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Pirapama Mangueirinha",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Pirapama TURURU",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Barbalho 1 e 2",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Barbalho em frente a lagoa",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Empresa Bauminas Estrada de Pirapama",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Empresa CONEGE Estrada de Pirapama (Antiga uninassau)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Granja Pajeú",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Castelo Recepções",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "SESI Cabo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Vila do SESI",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Rosa do Vento Chacara SHEKINÁ",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "CONE antes do Armazena",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Hospital Dom Helder Câmara",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Armazena Em frente ao Dom Helder",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Loginvest (TUPAN) BR-101",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Americanas BR-101",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "AMAZON BR-101",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "FotLev Ponte dos Carvalhos",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "CONE Ponte dos Carvalhos",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Ponte dos Carvalhos",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Ponte dos Carvalhos Vila nova por tras da fortlev",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Ponte dos Carvalhos Terminal de ônibus Nova Era",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Ponte dos Carvalhos Praça Marcos freire",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Ponte dos Carvalhos Cemitério",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Ponte dos Carvalhos Alto do sol",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Ponte dos Carvalhos Santo Estevão",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Ponte dos Carvalhos Maternidade",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Águia American Club Br-101",
+    "destino": "Pontezinha",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  }
+]

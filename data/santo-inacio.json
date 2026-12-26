@@ -1,0 +1,1322 @@
+[
+  {
+    "origem": "Santo Inácio",
+    "destino": "T.I Centro do Cabo",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Praça Theo Silva Centro do Cabo",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Rua São joão Centro do Cabo",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Hospital Mendo Sampaio (Mista)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Clínica Amor & Saúde",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Hospital Infantil Centro do Cabo",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Hospital InfantoJuvenil Centro do Cabo",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Câmara dos vereadores do Centro do Cabo",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Mauriti",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Torrinha Baixa",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Torrinha Alta",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Malaquias Baixo (inclui R. 5,9)",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Malaquias Alto Área da IEADPE",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Malaquias Alto (R. 4,7,10...)",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Terminal de Ônibus da Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Posto de Saúde na Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "UPA24h na Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Rua do Açude Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Rua Cristo Rei Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bairro São Francisco PRAÇA",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bairro São Francisco Baixo",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bairro São Francisco Alto",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bairro São Francisco Alto dos Mirandas",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bairro São Francisco Caixa D'água",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bairro São Francisco Rua do Bicudo",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bairro São Francisco Rua 53",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bairro São Francisco Rua da Aurora",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bela Vista Alta",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bela Vista Baixa",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Cruzeiro",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Padaria de Gilberto cruzeiro",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Toca",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Rua 25 da Bela Vista",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Charnequinha Baixa",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Charnequinha Alta",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Charnequinha (Área da quadra e aredores)",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Charnequinha (R. 2 após área da quadra)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Sapucaia",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Destilaria",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Comunidade da Destilaria",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Clube da Destilaria",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Vila Social",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Rua do Dique (Vila Social)",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Condomínio em frente ao Intense",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Motel Intense Prime",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "SAFPE PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "ATACADÃO PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "ASSAÍ PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Igreja do Amor PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Universal PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "AD Seara PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Santo Inácio",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Vila Roca",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Vila Roca Armazém Cusino",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Vila Claudete Antiga",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Casinhas 1ª Etapa (Até Marcelino Reboque)",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Casinhas 1ª Etapa (Direita após SENAI)",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Casinhas 2ª Etapa",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Garapú 1 (1º Modelo Até Nova Era)",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Garapú Espaço Cidadania",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Garapú 2 (Nova Era Até 2º Modelo)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Garapú Campo de Aranha",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Garapú 3 (2º Modelo Até Flamenguinho)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Garapú 3 Após Flamenguinho",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Garapú Em frente Ao Shopping",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Garapú VILA DA CONEST",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Comunidade Madri Iva (Subida do Shopping)",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Rosário",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "SEST-SENAT (Rosário)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Agodoais Sentido Ipojuca",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Agodoais Sentido Praia",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Serraria",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Serraria Pista",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Fábrica Tephane (Centro)",
+    "valor": 13.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Fábrica PepsiCo",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Fábrica Ball (antiga REXAM)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Fábrica Camil(Próx. a SOLAR)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Fábrica Urbano(Próx. a PepsiCo)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Fábrica Amcor (Próx. a PepsiCo)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Fábrica Coca-Cola Solar Suape",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Massangana",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Pista Preta (Vila Harminio)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Pista Preta (Alto Macaíba)",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Burrama/Lote 7/Quilombola",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Engenho Novo Até a STATUS",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Engenho Novo Até o Posto",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Engenho Novo Até a SETRE",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Engenho Novo RECANTO DO PARAÍSO",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Águia American Club Br-101",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Charneca Parte baixa",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Charneca Parte Alta",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Charneca Corgo",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Charneca Cajueiro",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Novo horizonte",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Alto dos Funcionários",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Fazenda casa Branca - Pirapama",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Pirapama Parte Baixa",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Pirapama Rua da Barragem",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Pirapama Parte Alta",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Pirapama CIDA PARK",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Pirapama Mangueirinha",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Pirapama TURURU",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Barbalho 1 e 2",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Barbalho em frente a lagoa",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Empresa Bauminas Estrada de Pirapama",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Empresa CONEGE Estrada de Pirapama (Antiga uninassau)",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Granja Pajeú",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Castelo Recepções",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "SESI Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Vila do SESI",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Rosa do Vento Chacara SHEKINÁ",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "CONE antes do Armazena",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Hospital Dom Helder Câmara",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Armazena Em frente ao Dom Helder",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Loginvest (TUPAN) BR-101",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Americanas BR-101",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "AMAZON BR-101",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "FotLev Ponte dos Carvalhos",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "CONE Ponte dos Carvalhos",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ponte dos Carvalhos",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ponte dos Carvalhos Vila nova por tras da fortlev",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ponte dos Carvalhos Terminal de ônibus Nova Era",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ponte dos Carvalhos Praça Marcos freire",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ponte dos Carvalhos Cemitério",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ponte dos Carvalhos Alto do sol",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ponte dos Carvalhos Santo Estevão",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ponte dos Carvalhos Maternidade",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Pontezinha",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Mercês",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Mercês Rua do Ferreiro",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Mercês Poços",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Bom Jesus até a Usina",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gurjaú",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Pau Santo",
+    "valor": 125.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Utinga",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Engenho Castelo",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Engenho Universo",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Sebastian Pol",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Sabiá",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Usina Liberdade",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Tapojí de cima",
+    "valor": 125.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Tapojí de Baixo",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Arariba de Cima",
+    "valor": 125.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Arariba de Baixo",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Jussaral",
+    "valor": 181.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Massauassu",
+    "valor": 125.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Tabatinga até o arruado",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Tabatinga após o arruado",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú Bar do thriller",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú Bar do Mário",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú Arco Mix",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú Hotel Canários",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú Maresia",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú até Escola Modelo",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú loteamento Águas Cumpridas",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú Jaqueira",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú Pantanal",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Gaibú Areal",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Enseadas dos Corais",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Enseadas dos Corais Setor 4",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Suape",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Suape Hotel Vila Galé",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Suape Paraíso",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Suape Lagoa do Zumbi",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Suape TIRIRI",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Suape Bar do Doido",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Suape Até Água Mineral",
+    "valor": 51.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Suape Sê Povo Entrada Bar do Doido",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Calhetas",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Nazaré",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Itapuama",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Itapuama Restaurante Côco Verde",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Xaréu",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Paiva (Pedágio Incluso)",
+    "valor": 76.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Amanco (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Shineray (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape POSTO SHELL (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Dexco (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Pamesa (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Estaleiro (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Refinaria LESTE (Pedágio Incluso)",
+    "valor": 76.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape SuperGas (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Ultragás (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Liquigás (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Tecon (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Bunge (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape Termope (Pedágio Incluso)",
+    "valor": 104.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Porto de Suape UltraCargo (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Praia de Muro Alto",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Praia de Porto de Galinhas",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Praia de Maracaípe",
+    "valor": 125.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Praia de Serrambi",
+    "valor": 167.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Praia do CUPE",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-UPA24h Ipojuca",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Vila do Estaleiro",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Centro",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Maternidade",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Rurópolis",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Eng Maranhão",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Nossa Senhora do Ó",
+    "valor": 90.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Ipojuca-Camela",
+    "valor": 118.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Tamandaré",
+    "valor": 251.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Sirinhaém",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Barra de Sirinhaém",
+    "valor": 167.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Rio Formoso",
+    "valor": 195.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Barreiros",
+    "valor": 265.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "São José da Coroa Grande",
+    "valor": 293.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Curcurana",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Barra de Jangada",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Barra de Jangada-Mercado Leve Mais",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Barra de Jangada-UPA24h",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Barra de Jangada-Terminal de Ônibus",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Barra de Jangada-Marinas",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Sotave",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Comportas",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Vitarella",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "cajueiro Seco",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Santo Inácio",
+    "destino": "Cajueiro Seco-T.i",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  }
+]

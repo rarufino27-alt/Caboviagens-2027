@@ -1,0 +1,1370 @@
+[
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "T.I Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Praça Theo Silva Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Rua São joão Centro do Cabo",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Hospital Mendo Sampaio (Mista)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Clínica Amor & Saúde",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Hospital Infantil Centro do Cabo",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Hospital InfantoJuvenil Centro do Cabo",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Câmara dos vereadores do Centro do Cabo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Mauriti",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Torrinha Baixa",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Torrinha Alta",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Malaquias Baixo (inclui R. 5,9)",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Malaquias Alto Área da IEADPE",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Malaquias Alto (R. 4,7,10...)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Cohab Antes da Passira",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Cohab Após a Passira",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Terminal de Ônibus da Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Posto de Saúde na Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "UPA24h na Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Rua Do Açude Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Rua Cristo Rei Cohab",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bairro São Francisco PRAÇA",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bairro São Francisco Baixo",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bairro São Francisco Alto",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bairro São Francisco Alto Rua 52, 28 e tv.",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bairro São Francisco Alto dos Mirandas",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bairro São Francisco Caixa D'água",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bairro São Francisco Rua do Bicudo",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bairro São Francisco Rua 53",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bairro São Francisco Rua da Aurora",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bela Vista Alta",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bela Vista Baixa",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Cruzeiro",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Padaria de Gilberto cruzeiro",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Toca",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Rua 25 da Bela Vista",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Charnequinha Baixa",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Charnequinha Alta",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Charnequinha (Área da quadra e aredores)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Charnequinha (R. 2 após área da quadra)",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Sapucaia",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Destilaria",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Comunidade da Destilaria",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Clube da Destilaria",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Vila Social",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Rua do Dique (Vila Social)",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Motel Intense Prime",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Condomínio em frente ao Intense",
+    "valor": 18.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "SAFPE PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "ATACADÃO PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "ASSAÍ PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Igreja do Amor PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Universal PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "AD Seara PE-60",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Santo Inácio",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pentecostal Filhos de Sião Santo Inácio",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Vila Roca",
+    "valor": 19.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Vila Roca Armazém Cusino",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Vila Claudete Antiga",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Casinhas 1ª Etapa (Até Marcelino Reboque)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Casinhas 1ª Etapa (Direita após SENAI)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Casinhas 2ª Etapa",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Garapú 1 (1º Modelo Até Nova Era)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Garapú Espaço Cidadania",
+    "valor": 22.39,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Garapú 2 (Nova Era Até 2º Modelo)",
+    "valor": 23.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Garapú Campo de Aranha",
+    "valor": 25.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Garapú 3 (2º Modelo Até Flamenguinho)",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Garapú 3 Após Flamenguinho",
+    "valor": 32.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Garapú Em frente Ao Shopping",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Lote Garapú 2 (Lote Dona Amara)",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Garapú VILA DA CONEST",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Loteamento DHARMA VILLE",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Comunidade Madri Iva (Subida do Shopping)",
+    "valor": 16.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Rosário",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "SEST-SENAT (Rosário)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Agodoais Sentido Ipojuca",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Agodoais Sentido Praia",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Serraria",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Serraria Pista",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Fábrica Tephane (Centro)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Fábrica PepsiCo",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Fábrica Ball (antiga REXAM)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Fábrica Camil(Próx. a SOLAR)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Fábrica Urbano(Próx. a PepsiCo)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Fábrica Amcor (Próx. a PepsiCo)",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Fábrica Coca-Cola Solar Suape",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Massangana",
+    "valor": 39.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pista Preta (Vila Harminio)",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pista Preta (Alto Macaíba)",
+    "valor": 47.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Burrama/Lote 7/Quilombola",
+    "valor": 44.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Engenho Novo Até a STATUS",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Engenho Novo Até o Posto",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Engenho Novo Até a SETRE",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Engenho Novo RECANTO DO PARAÍSO",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Águia American Club Br-101",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Charneca Parte baixa",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Charneca Parte Alta",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Charneca Corgo",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Charneca Cajueiro",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Novo horizonte (Principais)",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Novo Horizonte (Dificil Acesso)",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Alto dos Funcionários",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Fazenda casa Branca - Pirapama",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pirapama Parte Baixa",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pirapama Rua da Barragem",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pirapama Parte Alta",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pirapama CIDA PARK",
+    "valor": 34.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pirapama Mangueirinha",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pirapama TURURU",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Barbalho 1 e 2",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Barbalho em frente a lagoa",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Empresa Bauminas Estrada de Pirapama",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Empresa CONEGE Estrada de Pirapama (Antiga uninassau)",
+    "valor": 20.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Granja Pajeú",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Castelo Recepções",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "SESI Cabo",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Vila do SESI",
+    "valor": 27.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Rosa do Vento Chacara SHEKINÁ",
+    "valor": 37.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "CONE antes do Armazena",
+    "valor": 30.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Hospital Dom Helder Câmara",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Armazena Em frente ao Dom Helder",
+    "valor": 33.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Loginvest (TUPAN) BR-101",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Americanas BR-101",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "AMAZON BR-101",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "FotLev Ponte dos Carvalhos",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "CONE Ponte dos Carvalhos",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ponte dos Carvalhos",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ponte dos Carvalhos Vila nova por tras da fortlev",
+    "valor": 46.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ponte dos Carvalhos Terminal de ônibus Nova Era",
+    "valor": 46.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ponte dos Carvalhos Praça Marcos freire",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ponte dos Carvalhos Cemitério",
+    "valor": 46.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ponte dos Carvalhos Alto do sol",
+    "valor": 46.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ponte dos Carvalhos Santo Estevão",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ponte dos Carvalhos Maternidade",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pontezinha",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Mercês",
+    "valor": 60.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Mercês Rua do Ferreiro",
+    "valor": 60.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Mercês Poços",
+    "valor": 67.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Bom Jesus até a Usina",
+    "valor": 60.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gurjaú",
+    "valor": 76.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Pau Santo",
+    "valor": 132.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Utinga",
+    "valor": 74.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Engenho Castelo",
+    "valor": 90.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Engenho Universo",
+    "valor": 90.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Sebastian Pol",
+    "valor": 90.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Sabiá",
+    "valor": 90.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Usina Liberdade",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Tapojí de cima",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Tapojí de Baixo",
+    "valor": 130.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Arariba de Cima",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Arariba de Baixo",
+    "valor": 130.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Jussaral",
+    "valor": 202.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Massauassu",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Tabatinga até o arruado",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Tabatinga após o arruado",
+    "valor": 76.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú Bar do thriller",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú Bar do Mário",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú Arco Mix",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú Hotel Canários",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú Maresia",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú até Escola Modelo",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú loteamento Águas Cumpridas",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú Jaqueira",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú Pantanal",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Gaibú Areal",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Enseadas dos Corais",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Enseadas dos Corais Pentecostal Filhos de Sião",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Enseadas dos Corais Setor 4",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Suape",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Suape Hotel Vila Galé",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Suape Paraíso",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Suape Lagoa do Zumbi",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Suape TIRIRI",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Suape Bar do Doido",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Suape Até Água Mineral",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Suape Sê Povo Entrada Bar do Doido",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Calhetas",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Nazaré",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Itapuama",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Itapuama Restaurante Côco Verde",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Xaréu",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Paiva (Pedágio Incluso)",
+    "valor": 75.59,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Amanco (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Shineray (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape POSTO SHELL (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Dexco (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Pamesa (Pedágio Incluso)",
+    "valor": 69.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Estaleiro (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Refinaria LESTE (Pedágio Incluso)",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape SuperGas (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Ultragás (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Liquigás (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Tecon (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Bunge (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape Termope (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Porto de Suape UltraCargo (Pedágio Incluso)",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Praia de Muro Alto",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Praia de Porto de Galinhas",
+    "valor": 111.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Praia de Maracaípe",
+    "valor": 118.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Praia de Serrambi",
+    "valor": 160.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Praia do CUPE",
+    "valor": 97.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-UPA24h Ipojuca",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Vila do Estaleiro",
+    "valor": 41.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Centro",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Maternidade",
+    "valor": 48.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Rurópolis",
+    "valor": 53.19,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Eng Maranhão",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Nossa Senhora do Ó",
+    "valor": 83.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Ipojuca-Camela",
+    "valor": 104.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Tamandaré",
+    "valor": 237.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Sirinhaém",
+    "valor": 139.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Barra de Sirinhaém",
+    "valor": 167.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Rio Formoso",
+    "valor": 181.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Barreiros",
+    "valor": 244.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "São José da Coroa Grande",
+    "valor": 279.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Curcurana",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Barra de Jangada",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Barra de Jangada-Mercado Leve Mais",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Barra de Jangada-UPA24h",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Barra de Jangada-Terminal de Ônibus",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Barra de Jangada-Marinas",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Sotave",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Comportas",
+    "valor": 55.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Vitarella",
+    "valor": 58.79,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "cajueiro Seco",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  },
+  {
+    "origem": "Condomínio Porto do Cabo",
+    "destino": "Cajueiro Seco-T.i",
+    "valor": 62.99,
+    "regiao": "Cabo"
+  }
+]
