@@ -1,4 +1,4 @@
-const CACHE_NAME = "cabo-viagens-reveillon-dark-v4";
+const CACHE_NAME = "cabo-viagens-reveillon-dark-v5";
 
 const FILES_TO_CACHE = [
   "/",
