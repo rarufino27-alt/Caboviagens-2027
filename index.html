@@ -126,6 +126,43 @@
   .app-container{position:relative}
   .app-container:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:radial-gradient(circle,#d4a64e 0 1px,transparent 1.8px);background-size:46px 52px}
   @media(max-width:520px){.header:after{font-size:12px;letter-spacing:4px}.splash-loader{bottom:38px}}
+
+  /* CABO VIAGENS — tema único escuro Réveillon Premium */
+  :root{
+    color-scheme:dark;
+    --bg:#061426;--white:#0b2038;--text:#f5f2e9;--muted:#b8c5d5;--line:rgba(218,180,96,.28);
+  }
+  html,body{background:#061426!important;color:#f5f2e9!important;color-scheme:dark}
+  body{background:
+    radial-gradient(ellipse at 50% -12%,rgba(8,120,145,.22),transparent 48%),
+    radial-gradient(circle at 12% 18%,rgba(210,165,72,.08),transparent 24%),
+    linear-gradient(145deg,#041326,#071c34 52%,#041326)!important}
+  .app-container,.main-column,.side-column{background:transparent!important;color:#f5f2e9!important}
+  .section-heading h1,.section-heading h2,.section-heading p,.field-label,.card-label,.brand-name,.brand-sub{color:#f5f2e9!important}
+  .card,.card-modern,.route-card,.summary-card,.vehicle-card,.payment-card,.form-card{
+    background:linear-gradient(145deg,#0d2742,#091c32 72%,#0b223a)!important;
+    color:#f5f2e9!important;border:1px solid rgba(211,169,79,.42)!important;
+    box-shadow:0 14px 34px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.035)!important
+  }
+  input,select,textarea,.form-control{
+    background:#102b47!important;color:#fff!important;border:1px solid rgba(211,169,79,.42)!important
+  }
+  input::placeholder,textarea::placeholder{color:#aab8c8!important}
+  select option{background:#10243a!important;color:#fff!important}
+  .status-pill,.badge,.chip{background:rgba(8,191,174,.12)!important;color:#e8f5f4!important;border-color:rgba(8,191,174,.35)!important}
+  .seasonal-notice{background:linear-gradient(115deg,#06172f,#0b3155 60%,#07515a)!important;color:#fff!important}
+  .seasonal-notice p{color:#f4f0e7!important}
+  .cta-btn,.btn-primary,.calculate-btn,.btn-calculate{
+    background:linear-gradient(110deg,#b77c25,#f2d98b 48%,#c28b31)!important;
+    color:#09213a!important;border:1px solid #f9e6ad!important
+  }
+  .btn-secondary,.btn-outline{background:#102b47!important;color:#f6e7bd!important;border:1px solid rgba(211,169,79,.5)!important}
+  .divider,hr{border-color:rgba(211,169,79,.22)!important}
+  footer,.footer{background:linear-gradient(110deg,#041326,#092844)!important;color:#e9dfc8!important;border-top:1px solid rgba(211,169,79,.35)!important}
+  .modal,.modal-content,.dropdown-menu,.suggestions,.autocomplete-list{
+    background:#0a2038!important;color:#f5f2e9!important;border-color:rgba(211,169,79,.42)!important
+  }
+  .theme-toggle,.seasonal-audio-btn{display:none!important}
 </style>
 
 </head>
@@ -164,11 +201,7 @@
         Atendimento particular
       </div>
 
-      <button class="theme-toggle" id="themeToggle" type="button"
-        aria-label="Ativar modo escuro" aria-pressed="false" title="Alternar tema">
-        <i class="fa-solid fa-moon" aria-hidden="true"></i>
-        <span class="theme-toggle-label">Modo escuro</span>
-      </button>
+
 
     </div>
 
@@ -190,7 +223,7 @@
 
 <div class="seasonal-notice" role="note" aria-label="Comunicado de reajuste de tarifas">
   <strong>🎆 COMUNICADO ESPECIAL — RÉVEILLON 2027</strong>
-  <p>Devido ao grande volume de solicitações e para ampliar a disponibilidade de motoristas, as tarifas foram reajustadas em <span class="seasonal-percent">40% em todas as rotas, sem exceção</span>. A medida busca proporcionar mais disponibilidade, agilidade e qualidade no atendimento. Agradecemos a compreensão e desejamos um excelente Ano Novo!</p><button class="seasonal-audio-btn" id="seasonalAudioBtn" type="button" aria-label="Ouvir saudação de Ano Novo"><i class="fa-solid fa-volume-high" aria-hidden="true"></i> Ouvir saudação de Ano Novo</button>
+  <p>Devido ao grande volume de solicitações e para ampliar a disponibilidade de motoristas, as tarifas foram reajustadas em <span class="seasonal-percent">40% em todas as rotas, sem exceção</span>. A medida busca proporcionar mais disponibilidade, agilidade e qualidade no atendimento. Agradecemos a compreensão e desejamos um excelente Ano Novo!</p>
 </div>
 
 <div class="app-container">
@@ -928,46 +961,16 @@ document.getElementById("btnContinuar").onclick = ()=>{
 
 </script>
 
-<script src="js/theme-toggle.js" defer></script>
-<audio id="newYearFireworksAudio" preload="auto" src="audio/reveillon-2027-fireworks.wav"></audio>
+
+
 <script>
 (() => {
   const splash = document.getElementById("splashScreen");
-  const greeting = "O Cabo Viagens deseja a você um Feliz Ano Novo 2027! Que seu caminho seja iluminado por novas conquistas, bons encontros e muitas realizações. Boas festas!";
-  const fireworks = document.getElementById("newYearFireworksAudio");
-  const audioButton = document.getElementById("seasonalAudioBtn");
-  let soundStarted = false;
-  const speakGreeting = () => {
-    if (!("speechSynthesis" in window)) return;
-    try {
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(greeting);
-      utterance.lang = "pt-BR"; utterance.rate = 0.96; utterance.pitch = 1.03; utterance.volume = 1;
-      const voices = window.speechSynthesis.getVoices();
-      const ptVoice = voices.find(v => /^pt-BR/i.test(v.lang)) || voices.find(v => /^pt/i.test(v.lang));
-      if (ptVoice) utterance.voice = ptVoice;
-      window.speechSynthesis.speak(utterance);
-    } catch (e) { console.warn("Voz indisponível:", e); }
-  };
-  const startCelebration = () => {
-    if (fireworks) {
-      fireworks.currentTime = 0;
-      const play = fireworks.play();
-      if (play && typeof play.catch === "function") play.catch(() => {});
-    }
-    speakGreeting();
-    soundStarted = true;
-    if (audioButton) { audioButton.classList.add("is-playing"); audioButton.innerHTML = '<i class="fa-solid fa-volume-high" aria-hidden="true"></i> Saudação ativada'; }
-  };
-  if (audioButton) audioButton.addEventListener("click", startCelebration);
-  // Tentativa automática na abertura. Navegadores podem exigir toque do usuário.
-  window.addEventListener("load", () => { window.setTimeout(startCelebration, 450); }, { once: true });
   if (!splash) return;
   const dismiss = () => {
     splash.classList.add("is-hidden");
     window.setTimeout(() => splash.remove(), 650);
   };
-  // Exibe a abertura por um breve período para apresentar a marca e a saudação.
   window.setTimeout(dismiss, 9000);
 })();
 </script>
